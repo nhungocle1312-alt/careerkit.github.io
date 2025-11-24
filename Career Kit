@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hội Thảo Hướng Nghiệp 2025</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Montserrat',sans-serif;}
+body{line-height:1.6;color:#333;background:#f7f7f7;scroll-behavior:smooth;overflow-x:hidden;}
+
+/* Hero */
+header{
+    background:linear-gradient(135deg,#6a11cb 0%,#2575fc 100%);
+    color:white;text-align:center;padding:100px 20px;position:relative;overflow:hidden;
+}
+header h1{font-size:3rem;margin-bottom:20px;animation:fadeInDown 1s ease forwards;}
+header p{font-size:1.2rem;margin-bottom:30px;animation:fadeInUp 1s ease forwards;}
+.btn-primary{
+    background:#ffcc00;color:#333;padding:15px 30px;font-weight:600;border-radius:8px;text-decoration:none;transition:0.3s;display:inline-block;
+    animation:fadeInUp 1s 0.5s forwards;opacity:0;
+}
+.btn-primary:hover{background:#ffdb4d;transform:translateY(-3px);}
+
+/* Sections */
+section{padding:80px 20px;max-width:1200px;margin:0 auto;opacity:0;transform:translateY(30px);transition:1s;}
+section.active{opacity:1;transform:translateY(0);}
+h2{font-size:2rem;margin-bottom:40px;text-align:center;color:#2575fc;}
+
+/* Mentors */
+.mentors{display:flex;flex-wrap:wrap;gap:20px;justify-content:center;}
+.mentor{background:white;padding:20px;border-radius:12px;text-align:center;box-shadow:0 4px 10px rgba(0,0,0,0.1);width:220px;transition:transform 0.4s,box-shadow 0.4s,opacity 0.6s;opacity:0;}
+.mentor.active{opacity:1;transform:translateY(0);}
+.mentor:hover{transform:translateY(-8px);box-shadow:0 10px 25px rgba(0,0,0,0.2);}
+.mentor img{width:100px;height:100px;border-radius:50%;object-fit:cover;margin-bottom:15px;}
+.mentor h3{font-size:1.2rem;margin-bottom:5px;}
+.mentor p{font-size:0.9rem;color:#555;}
+
+/* Timeline */
+.timeline{display:flex;flex-direction:column;gap:30px;margin-top:40px;}
+.timeline-item{background:white;padding:20px;border-left:4px solid #2575fc;border-radius:6px;box-shadow:0 2px 6px rgba(0,0,0,0.1);opacity:0;transform:translateX(-50px);transition:0.8s;}
+.timeline-item.active{opacity:1;transform:translateX(0);}
+.timeline-item h4{margin-bottom:10px;color:#2575fc;}
+.timeline-item p{font-size:0.95rem;color:#555;}
+
+/* Form */
+.form-container{background:white;padding:40px;border-radius:12px;box-shadow:0 4px 10px rgba(0,0,0,0.1);max-width:600px;margin:0 auto;opacity:0;transform:translateY(30px);transition:1s;}
+.form-container.active{opacity:1;transform:translateY(0);}
+.form-container input,.form-container textarea{width:100%;padding:12px;margin-bottom:20px;border-radius:6px;border:1px solid #ccc;font-size:1rem;}
+.form-container button{width:100%;padding:15px;border:none;border-radius:8px;background:#2575fc;color:white;font-size:1rem;font-weight:600;cursor:pointer;transition:0.3s;}
+.form-container button:hover{background:#1a53c0;transform:translateY(-2px);}
+
+/* Download Button */
+.download-btn{display:inline-block;margin-top:20px;padding:12px 25px;background:#ffcc00;color:#333;font-weight:600;border-radius:8px;text-decoration:none;transition:0.3s;}
+.download-btn:hover{background:#ffdb4d;transform:translateY(-2px);}
+
+/* Footer */
+footer{background:#333;color:white;text-align:center;padding:40px 20px;}
+footer a{color:#ffcc00;text-decoration:none;}
+footer a:hover{text-decoration:underline;}
+
+/* Animations */
+@keyframes fadeInDown{0%{opacity:0;transform:translateY(-50px);}100%{opacity:1;transform:translateY(0);}}
+@keyframes fadeInUp{0%{opacity:0;transform:translateY(50px);}100%{opacity:1;transform:translateY(0);}}
+
+@media(max-width:768px){.mentors{flex-direction:column;align-items:center;}}
+</style>
+</head>
+<body>
+
+<!-- Hero -->
+<header>
+<h1>Hội Thảo Hướng Nghiệp 2025</h1>
+<p>Khám phá nghề nghiệp tương lai, gặp gỡ mentor, nhận Career Kit độc quyền!</p>
+<a href="#register" class="btn-primary">Đăng Ký Ngay</a>
+</header>
+
+<!-- About -->
+<section id="about">
+<h2>Về Chương Trình</h2>
+<p style="max-width:800px;margin:0 auto;text-align:center;">
+Chúng tôi tổ chức hội thảo hướng nghiệp dành cho học sinh lớp 12, cung cấp roadmap ngành nghề 3–5 năm tới, case study thực tế, và cơ hội mentor 1:1. Tất cả thông tin được cập nhật từ các nguồn uy tín, giúp bạn chuẩn bị tốt nhất cho lựa chọn tương lai.
+</p>
+</section>
+
+<!-- Mentors -->
+<section id="mentors">
+<h2>Gặp Mentor</h2>
+<div class="mentors">
+<div class="mentor">
+<img src="https://i.pravatar.cc/100?img=1" alt="Mentor 1">
+<h3>Nguyễn Văn A</h3>
+<p>Chuyên gia Công nghệ Thông tin</p>
+</div>
+<div class="mentor">
+<img src="https://i.pravatar.cc/100?img=2" alt="Mentor 2">
+<h3>Trần Thị B</h3>
+<p>Chuyên gia Marketing & Digital</p>
+</div>
+<div class="mentor">
+<img src="https://i.pravatar.cc/100?img=3" alt="Mentor 3">
+<h3>Lê Văn C</h3>
+<p>Chuyên gia Tài chính & Kinh tế</p>
+</div>
+</div>
+</section>
+
+<!-- Roadmap -->
+<section id="roadmap">
+<h2>Roadmap & Case Study</h2>
+<div class="timeline">
+<div class="timeline-item">
+<h4>2025 - Nghiên cứu ngành nghề</h4>
+<p>Khám phá các lĩnh vực tiềm năng, cập nhật xu hướng mới.</p>
+</div>
+<div class="timeline-item">
+<h4>2026 - Thực hành & trải nghiệm</h4>
+<p>Tham gia dự án thực tế, thực tập ngắn hạn.</p>
+</div>
+<div class="timeline-item">
+<h4>2027 - Chuẩn bị tuyển sinh & kỹ năng</h4>
+<p>Đào tạo kỹ năng cần thiết, tư vấn định hướng cá nhân.</p>
+</div>
+</div>
+<a href="#" class="download-btn" download>Tải Career Kit PDF</a>
+</section>
+
+<!-- Registration Form -->
+<section id="register">
+<h2>Đăng Ký Tham Gia</h2>
+<div class="form-container">
+<form id="registrationForm">
+<input type="text" name="name" placeholder="Họ và tên" required>
+<input type="email" name="email" placeholder="Email" required>
+<input type="text" name="school" placeholder="Trường học" required>
+<textarea name="note" placeholder="Ghi chú (nếu có)" rows="4"></textarea>
+<button type="submit">Gửi Đăng Ký</button>
+</form>
+</div>
+</section>
+
+<!-- Footer -->
+<footer>
+<p>© 2025 Hội Thảo Hướng Nghiệp | Liên hệ: <a href="mailto:contact@careerworkshop.vn">contact@careerworkshop.vn</a></p>
+</footer>
+
+<script>
+// Scroll Animation
+const sections = document.querySelectorAll('section');
+window.addEventListener('scroll', () => {
+    const scrollPos = window.scrollY + window.innerHeight - 100;
+    sections.forEach(section => { if(scrollPos > section.offsetTop) section.classList.add('active'); });
+
+    // Mentor & timeline items
+    document.querySelectorAll('.mentor').forEach(m => {if(scrollPos>m.offsetTop)m.classList.add('active');});
+    document.querySelectorAll('.timeline-item').forEach(t => {if(scrollPos>t.offsetTop)t.classList.add('active');});
+});
+
+// Google Sheets Integration
+const form = document.getElementById('registrationForm');
+form.addEventListener('submit', async (e)=>{
+    e.preventDefault();
+    const formData = new FormData(form);
+    const googleFormURL = 'https://docs.google.com/forms/d/e/YOUR_FORM_ID/formResponse';
+    const payload = new URLSearchParams();
+    payload.append('entry.1234567890', formData.get('name'));
+    payload.append('entry.0987654321', formData.get('email'));
+    payload.append('entry.1122334455', formData.get('school'));
+    payload.append('entry.5566778899', formData.get('note'));
+    try{
+        await fetch(googleFormURL,{method:'POST',mode:'no-cors',body:payload});
+        alert('Cảm ơn bạn đã đăng ký! Chúng tôi sẽ liên hệ qua email sớm nhất.');
+        form.reset();
+    } catch(err){alert('.');}
+});
+</script>
+</body>
+</html>
+git add .
+git commit -m "Add landing page"
+git push origin main
+
+
